@@ -1,0 +1,14 @@
+Version Control is basically just having a backup of your files, but in the perfect order.
+
+It's basically a history book for your project.
+
+What It Is:
+
+It's a system (like Git) that tracks every single tiny change you make to your code or files over time.
+Every time you save a significant milestone, it takes a clean, timestamped snapshot (called a commit).
+
+Why We Use It:
+
+Safety Net: If you mess up your code today, you can instantly rewind and revert to a perfect, working version from yesterday or last week. It makes fixing mistakes super simple.
+Teamwork: It lets a bunch of people work on the exact same project at the same time without accidentally erasing each other's files. It helps with collaboration.
+Isolation: You can work on a risky new feature in a separate workspace (a "branch"). The main project stays stable and safe until you confirm your new stuff is perfect and ready to join the rest.
