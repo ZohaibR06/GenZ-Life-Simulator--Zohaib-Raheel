@@ -4,7 +4,7 @@ It's basically a history book for your project.
 
 What It Is:
 
-It's a system (like Git) that tracks every single tiny change you make to your code or files over time.
+It's a system (like "Git") that tracks every single tiny change you make to your code or files over time.
 Every time you save a significant milestone, it takes a clean, timestamped snapshot (called a "commit").
 
 Why We Use It:
